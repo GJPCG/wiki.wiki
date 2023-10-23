@@ -19,3 +19,16 @@ Utiliza-se os : no inicio e no fim :thumbsup:, ou :smile:, ou :balloon:
 - [ ] estudar a formatação markdown
 - [x] entregar o TP1
 
+## Alertas (no GitHub)
+
+> [!Note]
+> Uma nota no documento
+
+> [!Important]
+> Uma nota Importante
+
+> [!Warning]
+> Uma nota de aviso
+
+---
+
