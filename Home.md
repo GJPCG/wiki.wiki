@@ -1,5 +1,5 @@
 # Páginas disponíveis
 
-* [Sintaxe básica](https://github.com/GJPCG/wiki/wiki/Sintaxe-b%C3%A1sica)
+* [Sintaxe básica](./Sintaxe-Extendida)
 
-* [Sintaxe Extendida](https://github.com/GJPCG/wiki/wiki/Sintaxe-Extendida)
+* [Sintaxe Extendida](./Sintaxe-básica)
