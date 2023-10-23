@@ -32,4 +32,4 @@ Utiliza-se os : no inicio e no fim :thumbsup:, ou :smile:, ou :balloon:
 
 ---
 
-Voltar para a página da [sintaxe basica]()
+Voltar para a página da [sintaxe basica](./Sintaxe-básica)
