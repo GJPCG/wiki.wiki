@@ -1,5 +1,5 @@
 # Páginas disponíveis
 
-* [Sintaxe básica](./Sintaxe-Extendida)
+* [Sintaxe básica do Markdown](./Sintaxe-Extendida)
 
-* [Sintaxe Extendida](./Sintaxe-básica)
+* [Sintaxe Extendida do Markdown](./Sintaxe-básica)
