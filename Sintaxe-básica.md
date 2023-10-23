@@ -77,3 +77,11 @@ Para criar links
 * Link para uma seção na mesma página: [voltar para o inicio](#a-sintaxe-básica-do-markdown)
 * Link para um ficheiro no repositório: [README](../blob/main/README.md)
 * Link para outra página do wiki: **TODO**
+
+Utilizando links de referencia:
+
+[github]:http://github.com
+[google]:http://google.com
+[ualg]:http://ualg.pt
+
+Podem utilizar o [site da Google][google] para obter informação sobre a [Ualg][ualg] e o [github]
