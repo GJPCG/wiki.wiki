@@ -68,3 +68,12 @@ _itálico_ pode ser obtido metendo a palavra/frase pretendida entre um _ no inic
 ~~texto rasurado~~ está rasurado porque tem dois ~~ no inicio e outros dois ~~ no fim
 
 ``texto de espaçamento fixo`` consegue-se metendo dois `` no inicio e dois `` no fim
+
+## Links
+
+Para criar links
+
+* Link para um site: [Github](https://github.com)
+* Link para uma seção na mesma página: [voltar para o inicio](#a-sintaxe-básica-do-markdown)
+* Link para um ficheiro no repositório: [README](../blob/main/README.md)
+* Link para outra página do wiki: **TODO**
