@@ -114,3 +114,7 @@ para "citar" um texto deve-se iniciar a linha com >
 >
 > deixei uma linha em branco
 > antes desta
+
+---
+
+![image](https://github.com/GJPCG/wiki/assets/148102550/c29b5a10-1209-456f-929f-16bbd484ae19)
