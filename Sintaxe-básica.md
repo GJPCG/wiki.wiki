@@ -85,3 +85,32 @@ Utilizando links de referencia:
 [ualg]:http://ualg.pt
 
 Podem utilizar o [site da Google][google] para obter informação sobre a [Ualg][ualg] e o [github]
+
+## Imagens
+
+Inserir uma imagem é como um link, mas procedido de um ponto de exclamação !
+
+![ualg](https://www.uece.br/ecint/wp-content/uploads/sites/67/2017/05/universidade-do-algarve-600x599.jpg)
+
+## Código
+
+Para inserir código numa linha mete-se o código entre `print("Hello World")` ...
+
+Para inserir blocos de código mete-se entre ``` (três)
+
+```python
+if __name__ == '__main__':
+    print("Hello World!")
+```
+
+
+## Citações de texto
+
+para "citar" um texto deve-se iniciar a linha com >
+
+> era uma vez...
+> uma turma TI
+> que queria um intervalo
+>
+> deixei uma linha em branco
+> antes desta
